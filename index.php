@@ -11,9 +11,9 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/data.js" defer></script>
-  <script src="assets/js/dashboard.js" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=<?= filemtime(__DIR__ . '/assets/css/style.css') ?>">
+  <script src="assets/js/data.js?v=<?= filemtime(__DIR__ . '/assets/js/data.js') ?>" defer></script>
+  <script src="assets/js/dashboard.js?v=<?= filemtime(__DIR__ . '/assets/js/dashboard.js') ?>" defer></script>
 </head>
 
 <body class="admin-body">
